@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">
+Run Machine Learning Algorithms
+</h3>
+
+<div class="card p-4 mt-4">
+
+<table class="table table-bordered text-center">
+
+<tr class="table-dark">
+<th>Algorithm</th>
+<th>Run</th>
+</tr>
+
+<tr>
+<td>Logistic Regression</td>
+<td>
+<a href="/run_algorithm/logistic" class="btn btn-primary">
+Run
+</a>
+</td>
+</tr>
+
+<tr>
+<td>Decision Tree</td>
+<td>
+<a href="/run_algorithm/dt" class="btn btn-success">
+Run
+</a>
+</td>
+</tr>
+
+<tr>
+<td>Random Forest</td>
+<td>
+<a href="/run_algorithm/rf" class="btn btn-warning">
+Run
+</a>
+</td>
+</tr>
+
+<tr>
+<td>KNN</td>
+<td>
+<a href="/run_algorithm/knn" class="btn btn-info">
+Run
+</a>
+</td>
+</tr>
+
+<tr>
+<td>SVM</td>
+<td>
+<a href="/run_algorithm/svm" class="btn btn-dark">
+Run
+</a>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+{% endblock %}

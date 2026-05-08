@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">
+{{algo}} Results
+</h3>
+
+<div class="card p-4 mt-4">
+
+<table class="table table-bordered">
+
+<tr>
+<th>Accuracy</th>
+<td>{{accuracy}}</td>
+</tr>
+
+<tr>
+<th>Precision</th>
+<td>{{precision}}</td>
+</tr>
+
+<tr>
+<th>Recall</th>
+<td>{{recall}}</td>
+</tr>
+
+<tr>
+<th>F1 Score</th>
+<td>{{f1}}</td>
+</tr>
+
+</table>
+
+<h4 class="text-center mt-4">
+Confusion Matrix
+</h4>
+
+<div class="text-center">
+
+<img src="/{{image}}" width="450">
+
+</div>
+
+</div>
+
+{% endblock %}

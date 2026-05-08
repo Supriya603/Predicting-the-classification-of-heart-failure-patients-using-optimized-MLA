@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">
+Prediction Results
+</h3>
+
+<table class="table table-bordered mt-4">
+
+<tr>
+<th>ID</th>
+<th>Age</th>
+<th>Prediction</th>
+</tr>
+
+{% for p in data %}
+
+<tr>
+<td>{{p.id}}</td>
+<td>{{p.age}}</td>
+<td>{{p.prediction}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

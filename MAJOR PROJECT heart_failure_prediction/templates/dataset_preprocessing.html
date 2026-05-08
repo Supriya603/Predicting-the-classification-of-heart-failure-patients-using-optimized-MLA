@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">
+Dataset Preprocessing
+</h3>
+
+<div class="card p-4 mt-3">
+
+<h5>Dataset Shape</h5>
+
+<p>
+Rows : {{shape[0]}} <br>
+Columns : {{shape[1]}}
+</p>
+
+<h5>Dataset Columns</h5>
+
+<ul>
+
+{% for col in columns %}
+
+<li>{{col}}</li>
+
+{% endfor %}
+
+</ul>
+
+<h5>Missing Values</h5>
+
+<table class="table table-bordered">
+
+<tr>
+<th>Column</th>
+<th>Missing Values</th>
+</tr>
+
+{% for col,val in null_values.items() %}
+
+<tr>
+<td>{{col}}</td>
+<td>{{val}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+{% endblock %}

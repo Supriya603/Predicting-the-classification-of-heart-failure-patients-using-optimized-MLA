@@ -1,0 +1,140 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-10">
+
+<div class="card shadow-lg p-4">
+
+<h3 class="text-center text-primary mb-4">
+Heart Failure Prediction
+</h3>
+
+<form method="POST">
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Age</label>
+<input type="number" name="age" class="form-control" required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Anaemia (0/1)</label>
+<select name="anaemia" class="form-control">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Creatinine Phosphokinase</label>
+<input type="number" name="cpk" class="form-control">
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Diabetes</label>
+<select name="diabetes" class="form-control">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Ejection Fraction</label>
+<input type="number" name="ejection_fraction" class="form-control">
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">High Blood Pressure</label>
+<select name="bp" class="form-control">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Platelets</label>
+<input type="number" name="platelets" class="form-control">
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Serum Creatinine</label>
+<input type="number" step="0.01" name="serum_creatinine" class="form-control">
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Serum Sodium</label>
+<input type="number" name="serum_sodium" class="form-control">
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Gender</label>
+<select name="sex" class="form-control">
+<option value="0">Female</option>
+<option value="1">Male</option>
+</select>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Smoking</label>
+<select name="smoking" class="form-control">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+</div>
+
+<div class="col-md-4 mb-3">
+<label class="form-label">Follow-up Time</label>
+<input type="number" name="time" class="form-control">
+</div>
+
+</div>
+
+<div class="text-center mt-3">
+
+<button class="btn btn-primary btn-lg px-5">
+Predict Heart Failure
+</button>
+
+</div>
+
+</form>
+
+{% if result %}
+
+<div class="alert alert-info text-center mt-4">
+
+<h4>Prediction Result</h4>
+
+{% if result == "Heart Failure" %}
+
+<span class="text-danger fw-bold">
+High Risk of Heart Failure
+</span>
+
+{% else %}
+
+<span class="text-success fw-bold">
+No Heart Failure Detected
+</span>
+
+{% endif %}
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

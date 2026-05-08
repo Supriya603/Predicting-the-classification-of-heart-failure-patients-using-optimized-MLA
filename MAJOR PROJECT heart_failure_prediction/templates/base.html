@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Heart Failure Prediction System</title>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+
+<style>
+
+body{
+background:#f5f7fb;
+font-family:Arial;
+}
+
+.navbar{
+background:#0d6efd;
+}
+
+.navbar-brand{
+font-weight:bold;
+color:white !important;
+}
+
+.footer{
+background:#0d6efd;
+color:white;
+padding:10px;
+margin-top:40px;
+text-align:center;
+}
+
+.banner{
+background:linear-gradient(to right,#0d6efd,#4facfe);
+color:white;
+padding:40px;
+text-align:center;
+}
+
+.card{
+box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+
+<a class="navbar-brand" href="/">Heart Failure Prediction</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/">Home</a>
+</li>
+
+{% if session.get('admin') %}
+
+<li class="nav-item">
+<a class="nav-link" href="/admin_home">Admin Dashboard</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/logout">Logout</a>
+</li>
+
+{% elif session.get('user') %}
+
+<li class="nav-item">
+<a class="nav-link" href="/predict">Predict</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/view_predictions">My Predictions</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/logout">Logout</a>
+</li>
+
+{% else %}
+
+<li class="nav-item">
+<a class="nav-link" href="/admin_login">Admin</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/user_login">User Login</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/register">Register</a>
+</li>
+
+{% endif %}
+
+</ul>
+
+</div>
+</nav>
+<div class="banner">
+
+<h1>Predicting the Classification of Heart Failure Patients</h1>
+
+<p>
+Using Optimized Machine Learning Algorithms
+</p>
+
+</div>
+
+<div class="container mt-4">
+
+{% block content %}
+
+{% endblock %}
+
+</div>
+
+<div class="footer">
+
+<p>© 2026 Heart Failure Prediction System | M.Tech Project</p>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">
+Algorithm Comparison
+</h3>
+
+<div class="card p-4 mt-4">
+
+<table class="table table-bordered text-center">
+
+<tr class="table-dark">
+
+<th>Algorithm</th>
+<th>Accuracy</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1 Score</th>
+
+</tr>
+
+{% for row in results %}
+
+<tr>
+
+<td>{{row.name}}</td>
+<td>{{row.accuracy}}</td>
+<td>{{row.precision}}</td>
+<td>{{row.recall}}</td>
+<td>{{row.f1}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+<h4 class="text-center mt-4">
+Accuracy Comparison Graph
+</h4>
+
+<div class="text-center">
+
+<img src="/static/results/accuracy_graph.png" width="650">
+
+</div>
+
+{% endblock %}

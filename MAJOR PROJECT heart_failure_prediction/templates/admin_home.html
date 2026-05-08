@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary mb-4">
+Admin Dashboard
+</h3>
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<a href="/upload_dataset" class="btn btn-primary w-100">
+Upload Dataset
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/view_dataset" class="btn btn-info w-100">
+View Dataset
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/dataset_preprocessing" class="btn btn-warning w-100">
+Dataset Preprocessing
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/feature_selection" class="btn btn-secondary w-100">
+Feature Selection
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/run_algorithms" class="btn btn-success w-100">
+Run ML Algorithms
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/compare_algorithms" class="btn btn-dark w-100">
+Compare Algorithms
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/confusion_matrix" class="btn btn-danger w-100">
+Confusion Matrix
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/accuracy_graph" class="btn btn-primary w-100">
+Accuracy Graph
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/view_users" class="btn btn-info w-100">
+View Users
+</a>
+</div>
+
+<div class="col-md-4 mb-3">
+<a href="/view_predictions" class="btn btn-success w-100">
+Prediction Results
+</a>
+</div>
+
+</div>
+
+{% endblock %}

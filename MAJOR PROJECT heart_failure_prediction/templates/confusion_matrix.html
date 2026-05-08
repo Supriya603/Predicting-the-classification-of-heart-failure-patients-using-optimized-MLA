@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">
+Confusion Matrix
+</h3>
+
+<div class="card p-4 mt-4">
+
+<p class="text-center">
+Confusion Matrix generated using Random Forest algorithm.
+</p>
+
+<div class="text-center mt-3">
+
+<img src="/{{image}}" width="500">
+
+</div>
+
+</div>
+
+{% endblock %}

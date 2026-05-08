@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="text-center text-primary">Upload Dataset</h3>
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card p-4 shadow">
+
+<form method="POST" enctype="multipart/form-data">
+
+<div class="mb-3">
+
+<label class="form-label">Select CSV Dataset</label>
+
+<input type="file" name="dataset" class="form-control">
+
+</div>
+
+<button class="btn btn-primary w-100">
+Upload Dataset
+</button>
+
+</form>
+
+{% if message %}
+
+<div class="alert alert-success mt-3 text-center">
+
+{{message}}
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
